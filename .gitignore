@@ -1,2 +1,5 @@
 # claude.ai から自動同期される Anthropic 製スキル（自作ではないので除外）
 synced/
+
+# 削除したスキルの一時置き場（claude.ai からの同期で作られる）
+.trash/
