@@ -4,7 +4,7 @@ Claude Code 用の自作スキル集（`~/.claude/skills`）。
 
 | スキル | 内容 |
 |---|---|
-| [commit-msg](commit-msg/SKILL.md) | ステージ済みの差分からコミットメッセージを1つ提案する（コミットはしない） |
+| [commit-msg](commit-msg/SKILL.md) | コミットするときに、ステージ済みの差分からコミットメッセージを作る（接頭辞・件名・本文のルール付き） |
 | [show-me](show-me/SKILL.md) | 直前の説明をツリー・表・図などのコンパクトな形で見せ直す |
 | [uiux-review](uiux-review/SKILL.md) | 画面のコードを使いやすさ・アクセシビリティの観点でレビューする |
 
